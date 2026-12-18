@@ -8,5 +8,4 @@
    :entry "main.janet"
    :languages ["graphql"]
    :extensions {"graphql" ["graphql" "gql"]}
-   :lsp {"graphql" {:single-file true}}
    :capabilities [:process-execution :editor-access]})
